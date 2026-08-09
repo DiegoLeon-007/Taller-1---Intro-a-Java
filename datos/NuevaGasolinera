@@ -1,0 +1,13 @@
+tipo:Extra:20000:40.0
+tipo:Corriente:15000:60.0
+tipo:Diesel:10900:20.0
+tipo:Biodiesel:5000:50.0
+surtidor:Patricia:Extra:0.0:Corriente:0.0:Diesel:0.0:Biodiesel:0.0
+surtidor:Francisco:Extra:0.0:Corriente:0.0:Diesel:0.0:Biodiesel:0.0
+surtidor:Ricardo:Extra:0.0:Corriente:0.0:Diesel:0.0:Biodiesel:0.0
+surtidor:Francisco:Extra:0.0:Corriente:0.0:Diesel:0.0:Biodiesel:0.0
+empleado:Francisco:0
+empleado:Ricardo:0
+empleado:Patricia:0
+empleado:Luna:0
+empleado:Jhon:0
